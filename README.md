@@ -1,4 +1,4 @@
-# DiLEMA Bot 🤖
+# DiLEMA
 
 <div align="center">
   <img src="./public/logo.jpeg" alt="DiLEMA Bot Logo" width="400" />
