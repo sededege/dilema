@@ -2,21 +2,33 @@
   "name": "dilema",
   "version": "0.1.0",
   "private": true,
+  "description": "DiLEMA Bot - Advanced AI Reasoning Bot with Twitter Integration and Web App Generation",
+  "main": "bot/index.js",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "bot": "node bot/index.js",
+    "bot:dev": "nodemon bot/index.js",
+    "bot:watch": "nodemon --watch bot bot/index.js"
   },
   "dependencies": {
     "next": "16.1.0",
     "react": "19.2.3",
-    "react-dom": "19.2.3"
+    "react-dom": "19.2.3",
+    "openai": "^4.20.0",
+    "twitter-api-v2": "^1.15.0",
+    "dotenv": "^16.3.1",
+    "node-cron": "^3.0.3",
+    "fs-extra": "^11.1.1",
+    "chalk": "^4.1.2"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
     "eslint": "^9",
     "eslint-config-next": "16.1.0",
-    "tailwindcss": "^4"
+    "tailwindcss": "^4",
+    "nodemon": "^3.0.2"
   }
 }
